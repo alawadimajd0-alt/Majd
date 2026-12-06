@@ -23,5 +23,5 @@
 
 - اسم الشركة: **Rakkas**
 - السلوجن «ختامُها مِسك»: **Aref Ruqaa Bold**
-- النصوص: **El Messiri** (وفي ملفات Word: **Arial**)
+- النصوص: **El Messiri** (وفي العقود والنماذج: **Noto Naskh Arabic** للعربي و**Noto Sans** للإنجليزي والأرقام، والخطان مدمجان داخل ملفات Word)
 - اللاتيني: **Marcellus**
